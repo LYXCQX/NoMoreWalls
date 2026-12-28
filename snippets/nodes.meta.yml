@@ -118,6 +118,25 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
+- name: 8|@zyzzzoao
+  obfs: salamander
+  obfs-password: leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI
+  password: d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU
+  port: 443
+  server: cn2-1.biuioi.eu.org
+  sni: cn2-1.biuioi.eu.org
+  tls: false
+  type: hysteria2
+- name: 8|@filembad
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.239.237.61
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  tls: false
+  type: hysteria2
 - name: '8|@confiig_hub #1'
   obfs: salamander
   obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
